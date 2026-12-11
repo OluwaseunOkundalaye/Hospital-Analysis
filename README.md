@@ -4,7 +4,7 @@ Patient Demographics, Medical Encounters, Insurance Costs & Procedures Analysis
 Massachusetts General Hospital — Synthetic Patient Dataset (2011–2022)
 
 **Table of Contents**
-- Project Overview
+- [Project Overview](https://github.com/OluwaseunOkundalaye/Hospital-Analysis#project-overview)
 - Dataset Overview
 - Database Structure & Relationships
 - Data Quality Assessment
