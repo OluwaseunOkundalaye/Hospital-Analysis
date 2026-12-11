@@ -18,7 +18,7 @@ Massachusetts General Hospital — Synthetic Patient Dataset (2011–2022)
 - Recommendations
 - Conclusion
 
-**PROJECT OVERVIEW**
+## PROJECT OVERVIEW
 
 **Project Background**
 
